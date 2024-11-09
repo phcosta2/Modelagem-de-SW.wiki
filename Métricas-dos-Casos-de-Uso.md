@@ -13,7 +13,7 @@
 | UC09 - Procedimento de Emergência      | Em outras emergências, os elevadores vão ao andar mais próximo, abrem as portas, e permanecem parados. | 3         | 3             | 5            | 45    | 90    |
 | UC10 - Monitorar Carga Máxima          | Emitir um aviso em caso de sobrecarga e suspender operação até a carga ser normalizada.                | 2         | 3             | 3            | 18    | 36    |
 | UC11 - Exibir Data/Hora do Último Login | Exibir a data e hora do último login de cada usuário controlador.                                       | 1         | 1             | 1            | 1     | 2     |
-
+| **Total**                           |                                                                                                           |         |               |              | **220** | **440** |
 ---
 
 ### Explicação dos Pesos e Cálculo das Horas
