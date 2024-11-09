@@ -1,8 +1,7 @@
 # Sistema de Controle de Elevadores - Rede de Hotéis
 
 O seguinte projeto foi desenvolvido para gerenciar a operação de elevadores em uma rede de hotéis. Este sistema é projetado a partir de requisitos 
-
-específicos buscando segurança para os usuários, controle eficiente dos elevadores e operações e bem estar dos usuários.
+ específicos buscando segurança para os usuários, controle eficiente dos elevadores e operações e bem estar dos usuários.
 
 ## Funcionalidades Principais
 
