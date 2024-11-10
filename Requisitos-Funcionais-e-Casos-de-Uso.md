@@ -25,10 +25,10 @@
 | RF01 - Controle centralizado                                | UC01 - Gerenciar Usuários do Sistema       | O sistema deve permitir o controle centralizado de elevadores a partir da sala de comando, incluindo o gerenciamento de usuários de controle. |
 | RF02 - Autenticação individualizada                         | UC02 - Logar no Sistema de Controle        | Acesso individualizado dos usuários controladores, com o usuário master gerenciando permissões.                   |
 | RF03 - Registro de atividades                               | UC03 - Registrar Ações de Comando          | Todas as ações no sistema devem ser registradas em logs auditáveis.                                              |
-| RF04 - Chamada de elevadores via botoeira externa           | UC06 - Chamar Elevador via Botoeira Externa| Permitir aos usuários chamar o elevador através da botoeira externa e escolher o andar desejado.                  |
-| RF05 - Configuração personalizada por unidade               | UC04 - Configurar Elevadores e Andares     | Permitir configuração da quantidade de elevadores e divisão de andares atendidos por cada um nas unidades maiores.|
-| RF06 - Divisão de andares por elevador em unidades maiores  | UC04 - Configurar Elevadores e Andares     | Para unidades com mais de 20 andares, o sistema deve permitir configurar quais elevadores atendem quais andares.  |
-| RF07 - Acesso exclusivo a andares VIP                       | UC05 - Configurar Acesso VIP               | Configuração de andares VIP com acesso controlado via reconhecimento facial no elevador.                          |
+| RF04 - Chamada de elevadores via botoeira externa           | UC04 - Chamar Elevador via Botoeira Externa| Permitir aos usuários chamar o elevador através da botoeira externa e escolher o andar desejado.                  |
+| RF05 - Configuração personalizada por unidade               | UC05 - Configurar Elevadores e Andares     | Permitir configuração da quantidade de elevadores e divisão de andares atendidos por cada um nas unidades maiores.|
+| RF06 - Divisão de andares por elevador em unidades maiores  | UC05 - Configurar Elevadores e Andares     | Para unidades com mais de 20 andares, o sistema deve permitir configurar quais elevadores atendem quais andares.  |
+| RF07 - Acesso exclusivo a andares VIP                       | UC06 - Configurar Acesso VIP               | Configuração de andares VIP com acesso controlado via reconhecimento facial no elevador.                          |
 | RF08 - Display interno do elevador                          | UC07 - Indicar Andar e Sentido de Movimento| Cada elevador deve ter um display interno que indica o andar atual e os próximos andares de parada.               |
 | RF09 - Indicador externo de sentido e andar                 | UC07 - Indicar Andar e Sentido de Movimento| Cada elevador deve ter um indicador externo mostrando o sentido de movimento (subindo/descendo) e o andar atual.   |
 | RF10 - Procedimento de incêndio                             | UC08 - Procedimento de Incêndio            | Em caso de incêndio, todos os elevadores devem descer para o térreo e abrir as portas automaticamente.            |
@@ -39,7 +39,7 @@
 
 # Explicação das Junções de Requisitos e Casos de Uso
 
-1. **RF05 e RF06 no UC04 - Configurar Elevadores e Andares**: Os requisitos relacionados à configuração de elevadores (quantidade e divisão de andares) foram combinados em um único caso de uso, pois ambos fazem parte da configuração de unidades hoteleiras que têm andares e elevadores variáveis. Agrupar esses requisitos facilita a configuração centralizada, evitando múltiplas interfaces de configuração.
+1. **RF05 e RF06 no UC05 - Configurar Elevadores e Andares**: Os requisitos relacionados à configuração de elevadores (quantidade e divisão de andares) foram combinados em um único caso de uso, pois ambos fazem parte da configuração de unidades hoteleiras que têm andares e elevadores variáveis. Agrupar esses requisitos facilita a configuração centralizada, evitando múltiplas interfaces de configuração.
 
 2. **RF08 e RF09 no UC07 - Indicar Andar e Sentido de Movimento**: Os requisitos sobre o display interno e o indicador externo de cada elevador foram combinados, já que ambos os elementos informam o usuário sobre a posição e o movimento do elevador. Isso permite um controle integrado do sistema de exibição e simplifica o desenvolvimento.
 
