@@ -16,8 +16,12 @@ O seguinte projeto foi desenvolvido para gerenciar a operação de elevadores em
 9. **Procedimentos de Emergência**: Protocolos específicos para situações de incêndio e outras emergências,quando acionado todos os elevadores irão imediatamente para o térreo.
 10. **Controle de Carga Máxima**: Sistema de detecção de sobrecarga com interrupção de operação em caso de excesso.
 
+## Responsáveis pela implementação do sistema
 
+> Felipe Orlando Lanzara (Líder Tecnico) - 24.122.055-7 
 
+> João Vitor Governatore (Cordenador de Programação) - 24.122.027-6
 
+> Pedro Henrique Lega Kramer Costa (Líder de Implementação) - 24.122.049-0
 
 
