@@ -53,10 +53,23 @@
 ### UC-05: Configurar Elevadores e Andares
 | Identificação | UC-05: Configurar Elevadores e Andares |
 | -- | -- |
-| **Função**       | Permitir que o sistema seja configurado para definir a quantidade de elevadores e a distribuição dos andares atendidos por cada elevador, principalmente em unidades com mais de 20 andares. |
+| **Função**       | Permitir ao administrador configurar o acesso exclusivo aos andares VIP, definindo a utilização de reconhecimento facial para controlar o acesso a esses andares. |
 | **Atores**       | Administrador do Sistema, Sistema |
 | **Pré-condição** | O administrador deve estar autenticado com permissões para configuração. |
-| **Pós-condição** | A configuração dos elevadores e andares é salva, e o sistema adapta o serviço de elevadores de acordo com a nova configuração. |
+| **Pós-condição** | A configuração de acesso VIP é salva, e apenas usuários autorizados podem acessar os andares VIP mediante reconhecimento facial. |
 | Fluxo Principal | 1- O administrador acessa a opção "Configurar Elevadores e Andares" no sistema. <br>2- O sistema exibe uma interface para configurar a quantidade de elevadores e a divisão de andares atendidos por cada elevador.<br>3- O administrador seleciona o número de elevadores e atribui os andares que cada elevador atenderá<br> 4- O administrador confirma a configuração.<br> 5- O sistema salva as configurações e aplica as mudanças para os elevadores da unidade. 6- O sistema exibe uma mensagem de confirmação e a configuração é registrada no log.|
 | Fluxo Alternativo | 2a- Se o administrador optar por usar uma configuração padrão, o sistema sugere a distribuição mais comum de elevadores, sem divisão por blocos/andares. |
+| Fluxo de Exceção |   |
+
+
+
+### UC06 - Configurar Acesso VIP
+| Identificação | UC06 - Configurar Acesso VIP |
+| -- | -- |
+| **Função**       | Permitir ao administrador configurar o acesso exclusivo aos andares VIP, definindo a utilização de reconhecimento facial para controlar o acesso a esses andares. |
+| **Atores**       | Administrador do Sistema, Sistema |
+| **Pré-condição** | O administrador deve estar autenticado com permissões para configuração. |
+| **Pós-condição** | A configuração de acesso VIP é salva, e apenas usuários autorizados podem acessar os andares VIP mediante reconhecimento facial. |
+| Fluxo Principal | 1- O administrador acessa a opção "Configurar Acesso VIP" no sistema. <br>2- O sistema exibe uma interface para definir quais andares são VIP e ativar o reconhecimento facial para controle de acesso.<br>O administrador seleciona os andares que terão acesso restrito e ativa o recurso de reconhecimento facial. <br> 4- O administrador salva as configurações.<br> 5- O sistema aplica as configurações e confirma que apenas usuários autorizados poderão acessar esses andares mediante reconhecimento facial.<br> 6- O sistema exibe uma mensagem de confirmação e registra a configuração no log de atividades.|
+| Fluxo Alternativo | 2a-  Se os andares VIP já estiverem configurados, o sistema exibe a configuração atual, permitindo ajustes.<br> 2b- O administrador pode manter as configurações atuais ou atualizar os andares VIP e os usuários autorizados para o acesso. |
 | Fluxo de Exceção |   |
