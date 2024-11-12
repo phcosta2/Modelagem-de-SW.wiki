@@ -62,7 +62,7 @@
 | Fluxo de Exceção |   |
 
 
-### UC06 - Configurar Acesso VIP
+### UC06: Configurar Acesso VIP
 | Identificação | UC06 - Configurar Acesso VIP |
 | -- | -- |
 | **Função**       | Permitir ao administrador configurar o acesso exclusivo aos andares VIP, definindo a utilização de reconhecimento facial para controlar o acesso a esses andares. |
@@ -74,7 +74,7 @@
 | Fluxo de Exceção |   |
 
 
-### UC07 - Indicar Andar e Sentido de Movimento
+### UC07: Indicar Andar e Sentido de Movimento
 | Identificação | UC07 - Indicar Andar e Sentido de Movimento |
 | -- | -- |
 | **Função**       | Exibir o andar atual e o sentido de movimento (subindo ou descendo) em displays internos e externos de cada elevador. |
@@ -85,7 +85,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |   |
 
-### UC08 - Procedimento de Incêndio
+### UC08: Procedimento de Incêndio
 | Identificação | UC08 - Procedimento de Incêndio |
 | -- | -- |
 | **Função**       | Garantir que, em caso de incêndio, todos os elevadores desçam ao térreo e abram as portas automaticamente, para facilitar a evacuação segura. |
@@ -96,7 +96,7 @@
 | Fluxo Alternativo |  |
 | Fluxo de Exceção |   |
 
-### UC09 - Procedimento de Emergência
+### UC09: Procedimento de Emergência
 | Identificação | UC09 - Procedimento de Emergência |
 | -- | -- |
 | **Função**       | Garantir que, em situações de emergência, os elevadores se dirijam ao andar mais próximo, abram as portas para permitir a saída dos passageiros e permaneçam parados com as portas fechadas após a evacuação. |
@@ -108,7 +108,7 @@
 | Fluxo de Exceção |   |
 
 
-### UC10 - Monitorar Carga Máxima
+### UC10: Monitorar Carga Máxima
 | Identificação | UC10 - Monitorar Carga Máxima |
 | -- | -- |
 | **Função**       | Monitorar o peso total dentro do elevador e emitir um aviso de sobrecarga, interrompendo a operação até que a carga esteja dentro dos limites de segurança. |
