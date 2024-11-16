@@ -10,7 +10,7 @@
 | **Pós-condição** | Usuários são gerenciados e as mudanças são registradas em log. |
 | Fluxo Principal | 1- O usuário Master ou Administrador acessa a opção "Gerenciar Usuários".<br>2- O sistema exibe a lista de usuários e suas permissões.<br>3- O usuário escolhe adicionar, remover ou editar um usuário.<br>4- O sistema solicita as informações para a operação. <br> 5- O usuário confirma a operação.<br> 6- O sistema salva as mudanças e atualiza a lista de usuários.<br> 7-  A ação é registrada em um log auditável. |
 | Fluxo Alternativo |  |
-| Fluxo de Exceção | 1a- Se o usuário não tiver permissão, o sistema exibe uma mensagem de erro.<br> 5a- O sistema exibe uma mensagem de erro e solicita tentar novamente mais tarde. |
+| Fluxo de Exceção |  |
 
 
 ### UC-02: Logar no Sistema de Controle
