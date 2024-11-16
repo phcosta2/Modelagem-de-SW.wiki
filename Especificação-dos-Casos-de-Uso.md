@@ -22,7 +22,7 @@
 | **Pós-condição** | O usuário tem acesso conforme sua permissão. |
 | Fluxo Principal | 1- O usuário acessa a tela de login.<br>2- O sistema solicita nome de usuário e senha.<br>3- O usuário insere os dados e confirma.<br>4- O sistema valida os dados e concede acesso.|
 | Fluxo Alternativo |  |
-| Fluxo de Exceção | 4a-  sistema exibe uma mensagem de erro para nome de usuário ou senha incorretos.<br> 4b- Após várias tentativas falhas, o sistema bloqueia temporariamente o usuário. |
+| Fluxo de Exceção | 4a-  sistema exibe uma mensagem de erro para nome de usuário ou senha incorretos.<br>|
 
 
 ### UC-03: Registrar Ações de Comando
