@@ -17,7 +17,7 @@
 | Identificação | UC-02: Logar no Sistema de Controle |
 | -- | -- |
 | **Função**       | Autenticar usuários do sistema de controle. |
-| **Atores**       | Usuário Master, Administrador do Sistema |
+| **Atores**       | Usuário Master, Administrador do Sistema, Sistema |
 | **Pré-condição** | O sistema deve estar acessível. |
 | **Pós-condição** | O usuário tem acesso conforme sua permissão. |
 | Fluxo Principal | 1- O usuário acessa a tela de login.<br>2- O sistema solicita nome de usuário e senha.<br>3- O usuário insere os dados e confirma.<br>4- O sistema valida os dados e concede acesso.|
