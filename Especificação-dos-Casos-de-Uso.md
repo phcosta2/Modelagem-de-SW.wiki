@@ -89,7 +89,7 @@
 | Identificação | UC08 - Procedimento de Incêndio |
 | -- | -- |
 | **Função**       | Garantir que, em caso de incêndio, todos os elevadores desçam ao térreo e abram as portas automaticamente, para facilitar a evacuação segura. |
-| **Atores**       | Sistema, Sensores de Incêndio, Usuários |
+| **Atores**       | Sistema, Sensores de Incêndio, Usuários (opcional) |
 | **Pré-condição** | O sistema de detecção de incêndio deve estar funcionando e conectado ao sistema de controle dos elevadores. |
 | **Pós-condição** | Todos os elevadores estão parados no térreo com as portas abertas e desativados até o fim da situação de incêndio. |
 | Fluxo Principal | 1- O sistema de detecção de incêndio detecta um sinal de incêndio e envia um alerta para o sistema de controle dos elevadores. <br>2- O sistema de controle desativa todas as chamadas e direciona todos os elevadores para o térreo.<br>3- Cada elevador desce ao térreo, ignorando paradas intermediárias. <br> 4- Ao chegar ao térreo, os elevadores abrem automaticamente as portas para permitir a evacuação.<br> 5- Os elevadores permanecem no térreo com as portas abertas e desativados até que o sinal de incêndio seja desativado. |
@@ -100,7 +100,7 @@
 | Identificação | UC09 - Procedimento de Emergência |
 | -- | -- |
 | **Função**       | Garantir que, em situações de emergência, os elevadores se dirijam ao andar mais próximo, abram as portas para permitir a saída dos passageiros e permaneçam parados com as portas fechadas após a evacuação. |
-| **Atores**       | Sistema, Sensores de Emergência, Usuários |
+| **Atores**       | Sistema, Sensores de Emergência, Usuários (opcional) |
 | **Pré-condição** | O sistema de detecção de emergência deve estar funcionando e conectado ao sistema de controle dos elevadores. |
 | **Pós-condição** | Todos os elevadores estão parados no andar mais próximo, com as portas fechadas após a evacuação, e permanecem desativados até o fim da situação de emergência. |
 | Fluxo Principal | 1- O sistema de detecção de emergência identifica uma situação de emergência e envia um alerta para o sistema de controle dos elevadores. <br>2- O sistema de controle desativa todas as chamadas e direciona cada elevador ao andar mais próximo de sua posição atual.<br>3- Cada elevador para no andar mais próximo e abre automaticamente as portas para permitir a saída dos passageiros. <br> 4- Após a evacuação, as portas do elevador se fecham, e o elevador permanece parado e desativado até que o sinal de emergência seja desativado. |
