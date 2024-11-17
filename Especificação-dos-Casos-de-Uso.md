@@ -58,7 +58,7 @@
 | **Pré-condição** | O administrador deve estar autenticado com permissões para configuração. |
 | **Pós-condição** | A configuração de acesso VIP é salva, e apenas usuários autorizados podem acessar os andares VIP mediante reconhecimento facial. |
 | Fluxo Principal | 1- O administrador acessa a opção "Configurar Elevadores e Andares" no sistema. <br>2- O sistema exibe uma interface para configurar a quantidade de elevadores e a divisão de andares atendidos por cada elevador.<br>3- O administrador seleciona o número de elevadores e atribui os andares que cada elevador atenderá<br> 4- O administrador confirma a configuração.<br> 5- O sistema salva as configurações e aplica as mudanças para os elevadores da unidade. 6- O sistema exibe uma mensagem de confirmação e a configuração é registrada no log.|
-| Fluxo Alternativo | 2a- Se o administrador optar por usar uma configuração padrão, o sistema sugere a distribuição mais comum de elevadores, sem divisão por blocos/andares. |
+| Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
 
