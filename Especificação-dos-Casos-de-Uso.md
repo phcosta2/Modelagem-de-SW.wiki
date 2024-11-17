@@ -78,7 +78,7 @@
 | Identificação | UC07 - Indicar Andar e Sentido de Movimento |
 | -- | -- |
 | **Função**       | Exibir o andar atual e o sentido de movimento (subindo ou descendo) em displays internos e externos de cada elevador. |
-| **Atores**       | Usuário, Sistema |
+| **Atores**       | Elevador, Sistema, Usuário (opcional) |
 | **Pré-condição** | O elevador está em funcionamento e tem acesso aos dados de andar atual e destino. |
 | **Pós-condição** | Os usuários dentro e fora do elevador visualizam corretamente o andar atual e o sentido de movimento do elevador. |
 | Fluxo Principal | 1- O elevador inicia o movimento para o próximo andar requisitado. <br>2- O sistema identifica o sentido de movimento (subindo ou descendo) e o andar atual do elevador.<br>3- O display interno do elevador atualiza para exibir o andar atual e os próximos andares de parada. <br> 4- O display externo atualiza para mostrar o sentido de movimento e o andar atual do elevador.<br> 5- O elevador atinge o andar de destino e atualiza as informações dos displays, caso continue em movimento. |
@@ -112,7 +112,7 @@
 | Identificação | UC10 - Monitorar Carga Máxima |
 | -- | -- |
 | **Função**       | Monitorar o peso total dentro do elevador e emitir um aviso de sobrecarga, interrompendo a operação até que a carga esteja dentro dos limites de segurança. |
-| **Atores**       | Usuário, Sistema |
+| **Atores**       | Elevador, Sistema |
 | **Pré-condição** | O elevador está em funcionamento e com o sensor de carga ativo. |
 | **Pós-condição** | A operação do elevador é interrompida em caso de sobrecarga, e o sistema emite um aviso até que a carga esteja adequada. |
 | Fluxo Principal | 1- O elevador monitora continuamente o peso total dentro da cabine usando o sensor de carga. <br>2- Se o peso total estiver dentro dos limites, o elevador opera normalmente.<br>3- Caso o peso ultrapasse o limite permitido, o sistema emite um aviso sonoro e visual de sobrecarga. <br> 4- O elevador interrompe a operação e permanece parado até que a carga esteja dentro do limite seguro. <br> 5- Quando o peso estiver novamente dentro dos limites permitidos, o aviso cessa e o elevador retoma a operação normal. |
