@@ -115,6 +115,6 @@
 | **Atores**       | Elevador, Sistema |
 | **Pré-condição** | O elevador está em funcionamento e com o sensor de carga ativo. |
 | **Pós-condição** | A operação do elevador é interrompida em caso de sobrecarga, e o sistema emite um aviso até que a carga esteja adequada. |
-| Fluxo Principal | 1- O elevador monitora continuamente o peso total dentro da cabine usando o sensor de carga. <br>2- Se o peso total estiver dentro dos limites, o elevador opera normalmente.<br>3- Caso o peso ultrapasse o limite permitido, o sistema emite um aviso sonoro e visual de sobrecarga. <br> 4- O elevador interrompe a operação e permanece parado até que a carga esteja dentro do limite seguro. <br> 5- Quando o peso estiver novamente dentro dos limites permitidos, o aviso cessa e o elevador retoma a operação normal. |
+| Fluxo Principal | 1- O elevador monitora continuamente o peso total dentro da cabine usando o sensor de carga. <br>2- Se o peso total estiver dentro dos limites, o elevador opera normalmente.<br> |
 | Fluxo Alternativo | - |
-| Fluxo de Exceção | - |
+| Fluxo de Exceção | 2a- O elevador interrompe a operação e permanece parado até que a carga esteja dentro do limite seguro.<br> 2b- Durante esse tempo ele emitirá avisos sonoros regularmente. <br> 2c- Quando o peso estiver novamente dentro dos limites permitidos, o aviso cessa e o elevador retoma a operação normal. |
