@@ -46,7 +46,7 @@
 Essa combinação de requisitos e casos de uso reduz a complexidade do sistema e facilita o gerenciamento dos requisitos, mantendo a funcionalidade original. 
 
 
-# Requisitos funcionais não ultilizados
+# Requisitos funcionais não utilizados
 
 | ID   | Requisito Funcional                                           | Descrição                                                                                                                                                                         |
 |------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
