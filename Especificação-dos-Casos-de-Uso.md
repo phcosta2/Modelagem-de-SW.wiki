@@ -69,7 +69,7 @@
 | **Atores**       | Administrador do Sistema, Sistema |
 | **Pré-condição** | O administrador deve estar autenticado com permissões para configuração. |
 | **Pós-condição** | A configuração de acesso VIP é salva, e apenas usuários autorizados podem acessar os andares VIP mediante reconhecimento facial. |
-| Fluxo Principal | 1- O administrador acessa a opção "Configurar Acesso VIP" no sistema. <br>2- O sistema exibe uma interface para definir quais andares são VIP e ativar o reconhecimento facial para controle de acesso.<br> 3- O administrador seleciona os andares que terão acesso restrito e ativa o recurso de reconhecimento facial. <br> 4- O administrador salva as configurações.<br> 5- O sistema aplica as configurações e confirma que apenas usuários autorizados poderão acessar esses andares mediante reconhecimento facial.<br> 6- O sistema exibe uma mensagem de confirmação e registra a configuração no log de atividades.|
+| Fluxo Principal | 1- O administrador acessa a opção "Configurar Acesso VIP" no sistema. <br>2- O sistema exibe uma interface para definir quais andares são VIP e ativar o reconhecimento facial para controle de acesso.<br> 3- O administrador seleciona os andares que terão acesso restrito e ativa o recurso de reconhecimento facial. <br> 4- O sistema salva as configurações.<br> 5- O sistema aplica as configurações e confirma que apenas usuários autorizados poderão acessar esses andares mediante reconhecimento facial.<br> 6- O sistema exibe uma mensagem de confirmação e registra a configuração no log de atividades.|
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
