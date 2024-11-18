@@ -45,8 +45,8 @@
 | **Atores**       | Usuário, Sistema |
 | **Pré-condição** | Elevador disponível e sistema operacional. |
 | **Pós-condição** | O elevador responde ao comando e se move até o andar solicitado. |
-| Fluxo Principal | 1- O usuário pressiona o botão de chamada. <br>2- O sistema registra a chamada e informa o elevador disponível.<br>3- O elevador se move até o andar solicitado.|
-| Fluxo Alternativo | 3a- Se todos os elevadores estiverem ocupados, um o usuário deverá esperar até que um elevador desocupe e vá até seu andar |
+| Fluxo Principal | 1- O usuário pressiona o botão de chamada. <br> 2- O sistema registra a chamada e informa o elevador disponível.<br>3- O elevador se move até o andar solicitado.|
+| Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
 
