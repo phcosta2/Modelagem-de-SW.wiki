@@ -89,10 +89,10 @@
 | Identificação | UC08 - Procedimento de Incêndio |
 | -- | -- |
 | **Função**       | Garantir que, em caso de incêndio, todos os elevadores desçam ao térreo e abram as portas automaticamente, para facilitar a evacuação segura. |
-| **Atores**       | Sistema, Sensores de Incêndio, Usuários (opcional) |
+| **Atores**       | Sistema, Sensores de Incêndio |
 | **Pré-condição** | O sistema de detecção de incêndio deve estar funcionando e conectado ao sistema de controle dos elevadores. |
 | **Pós-condição** | Todos os elevadores estão parados no térreo com as portas abertas e desativados até o fim da situação de incêndio. |
-| Fluxo Principal | 1- O sistema de detecção de incêndio detecta um sinal de incêndio e envia um alerta para o sistema de controle dos elevadores. <br>2- O sistema de controle desativa todas as chamadas e direciona todos os elevadores para o térreo.<br>3- Cada elevador desce ao térreo, ignorando paradas intermediárias. <br> 4- Ao chegar ao térreo, os elevadores abrem automaticamente as portas para permitir a evacuação.<br> 5- Os elevadores permanecem no térreo com as portas abertas e desativados até que o sinal de incêndio seja desativado. |
+| Fluxo Principal | 1- O sistema de detecção de incêndio detecta um sinal de incêndio e envia um alerta para o sistema de controle dos elevadores. <br>2- O sistema de controle desativa todas as chamadas e direciona todos os elevadores para o térreo.<br> 3- Ao chegar ao térreo, os elevadores abrem automaticamente as portas para permitir a evacuação.<br> 4- Os elevadores permanecem no térreo com as portas abertas e desativadas até que o sinal de incêndio seja desativado. |
 | Fluxo Alternativo | - |
 | Fluxo de Exceção | - |
 
