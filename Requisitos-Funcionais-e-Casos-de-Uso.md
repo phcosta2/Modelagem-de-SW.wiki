@@ -51,3 +51,6 @@ Essa combinação de requisitos e casos de uso reduz a complexidade do sistema e
 | ID   | Requisito Funcional                                           | Descrição                                                                                                                                                                         |
 |------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | RF13 | Exibição de data/hora do último login                         | O sistema deve exibir a data e hora do último login de cada usuário controlador para controle e segurança.                                                                        |
+
+
+Motivo: Não há necessidade de exibir a data e hora do último login do usuário, pois essa informação já está registada nos logs de auditoria, desde que haja alguma alteração no sistema. Caso não haja alterações realizadas no sistema não faz sentido exibir data/hora do último login, pois seria redundante.
