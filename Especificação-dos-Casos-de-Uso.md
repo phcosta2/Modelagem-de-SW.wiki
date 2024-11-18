@@ -54,7 +54,7 @@
 | Identificação | UC-05: Configurar Elevadores e Andares |
 | -- | -- |
 | **Função**       |  |
-| **Atores**       | Administrador do Sistema, Sistema |
+| **Atores**       | Administrador do Sistema, Usuário Master, Sistema |
 | **Pré-condição** | O administrador deve estar autenticado com permissões para configuração. |
 | **Pós-condição** | A configuração de acesso VIP é salva, e apenas usuários autorizados podem acessar os andares VIP mediante reconhecimento facial. |
 | Fluxo Principal | 1- O administrador acessa a opção "Configurar Elevadores e Andares" no sistema. <br>2- O sistema exibe uma interface para configurar a quantidade de elevadores e a divisão de andares atendidos por cada elevador.<br>3- O administrador seleciona o número de elevadores e atribui os andares que cada elevador atenderá. <br> 4- O administrador confirma a configuração.<br> 5- O sistema salva as configurações e aplica as mudanças para os elevadores da unidade. <br> 6- A configuração é registrada no log.|
