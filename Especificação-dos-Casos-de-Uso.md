@@ -42,7 +42,7 @@
 | Identificação | UC-04: Chamar Elevador via Botoeira Externa |
 | -- | -- |
 | **Função**       | Permitir aos usuários chamar o elevador através de um painel externo e selecionar o andar desejado. |
-| **Atores**       | Usuário, Sistema |
+| **Atores**       | Usuário, Sistema, Elevador |
 | **Pré-condição** | Elevador disponível e sistema operacional. |
 | **Pós-condição** | O elevador responde ao comando e se move até o andar solicitado. |
 | Fluxo Principal | 1- O usuário pressiona o botão de chamada. <br> 2- O sistema registra a chamada e informa o elevador disponível.<br>3- O elevador se move até o andar solicitado.|
@@ -78,7 +78,7 @@
 | Identificação | UC07 - Indicar Andar e Sentido de Movimento |
 | -- | -- |
 | **Função**       | Exibir o andar atual e o sentido de movimento (subindo ou descendo) em displays internos e externos de cada elevador. |
-| **Atores**       | Elevador, Sistema, Usuário (opcional) |
+| **Atores**       | Elevador, Sistema |
 | **Pré-condição** | O elevador está em funcionamento e tem acesso aos dados de andar atual e destino. |
 | **Pós-condição** | Os usuários dentro e fora do elevador visualizam corretamente o andar atual e o sentido de movimento do elevador. |
 | Fluxo Principal | 1- O elevador inicia o movimento para o próximo andar requisitado. <br>2- O sistema identifica o sentido de movimento (subindo ou descendo) e o andar atual do elevador.<br>3- O display interno do elevador atualiza para exibir o andar atual e os próximos andares de parada. <br> 4- O display externo atualiza para mostrar o sentido de movimento e o andar atual do elevador.<br> 5- O elevador atinge o andar de destino e atualiza as informações dos displays, caso continue em movimento. |
@@ -89,7 +89,7 @@
 | Identificação | UC08 - Procedimento de Incêndio |
 | -- | -- |
 | **Função**       | Garantir que, em caso de incêndio, todos os elevadores desçam ao térreo e abram as portas automaticamente, para facilitar a evacuação segura. |
-| **Atores**       | Sistema, Sensores de Incêndio |
+| **Atores**       | Sistema, Sensores de Incêndio, Elevador |
 | **Pré-condição** | O sistema de detecção de incêndio deve estar funcionando e conectado ao sistema de controle dos elevadores. |
 | **Pós-condição** | Todos os elevadores estão parados no térreo com as portas abertas e desativados até o fim da situação de incêndio. |
 | Fluxo Principal | 1- O sistema de detecção de incêndio detecta um sinal de incêndio e envia um alerta para o sistema de controle dos elevadores. <br>2- O sistema de controle desativa todas as chamadas e direciona todos os elevadores para o térreo.<br> 3- Ao chegar ao térreo, os elevadores abrem automaticamente as portas para permitir a evacuação.<br> 4- Os elevadores permanecem no térreo com as portas abertas e desativadas até que o sinal de incêndio seja desativado. |
@@ -100,7 +100,7 @@
 | Identificação | UC09 - Procedimento de Emergência |
 | -- | -- |
 | **Função**       | Garantir que, em situações de emergência, os elevadores se dirijam ao andar mais próximo, abram as portas para permitir a saída dos passageiros e permaneçam parados com as portas fechadas após a evacuação. |
-| **Atores**       | Sistema, Sensores de Emergência, Usuários (opcional) |
+| **Atores**       | Sistema, Sensores de Emergência, Elevador |
 | **Pré-condição** | O sistema de detecção de emergência deve estar funcionando e conectado ao sistema de controle dos elevadores. |
 | **Pós-condição** | Todos os elevadores estão parados no andar mais próximo, com as portas fechadas após a evacuação, e permanecem desativados até o fim da situação de emergência. |
 | Fluxo Principal | 1- O sistema de detecção de emergência identifica uma situação de emergência e envia um alerta para o sistema de controle dos elevadores. <br>2- O sistema de controle desativa todas as chamadas e direciona cada elevador ao andar mais próximo de sua posição atual.<br>3- Cada elevador para no andar mais próximo e abre automaticamente as portas para permitir a saída dos passageiros. <br> 4- Após a evacuação, as portas do elevador se fecham, e o elevador permanece parado e desativado até que o sinal de emergência seja desativado. |
