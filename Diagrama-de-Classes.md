@@ -1,3 +1,3 @@
 # Diagrama de Classes
 
-![](https://github.com/phcosta2/Modelagem-de-SW/blob/main/Diagrama%20de%20classes.png)
+![](https://github.com/phcosta2/Modelagem-de-SW/blob/main/Diagrama%20de%20classes%20.png)
